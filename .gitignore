@@ -29,3 +29,4 @@ dbt_packages/
 /dbt_packages/
 
 /profiles.yml
+rich_dbt_youtube/profiles.yml
