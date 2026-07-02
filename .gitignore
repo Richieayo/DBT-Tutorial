@@ -8,3 +8,24 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# Python Virtual Environment
+.venv/
+
+*.pyc
+
+# IDE Settings
+.vscode/
+
+# dbt Logs and Compiled Artifacts
+logs/
+*/logs/
+target/
+*/target/
+
+# dbt Packages (these are downloaded via command, no need to track them)
+dbt_packages/
+/dbt_packages/
+
+/profiles.yml
