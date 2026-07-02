@@ -46,4 +46,4 @@ models:
 
 seeds:
   rich_dbt_youtube:
-    +schema: bronze
+    schema: bronze
